@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Khushal - Full Stack Devloper</title>
+    <!-- Font Awesome CSS link -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      xintegrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- Your local stylesheet, assuming it exists -->
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+    <!-- Preload images for faster loading -->
+    <link
+      rel="preload"
+      as="image"
+      href="./assets/images/IMG_20231017_202747_775.jpg"
+    />
+    <link rel="preload" as="image" href="./assets/images/image-mask.svg" />
+  </head>
+
+  <!-- The body class will be changed by the JavaScript theme toggle -->
+  <body class="black">
+    <header class="header">
+      <div class="container">
+        <a href="#home" class="logo">Khushal</a>
+        <nav class="navbar" data-navbar="">
+          <div class="navbar-top">
+            <a href="#home" class="logo">Khushal</a>
+            <button class="navbar-close-btn" data-nav-toggler>
+              <i class="fa fa-window-close" style="color: #fdff00"></i>
+            </button>
+          </div>
+          <ul class="navbar-list">
+            <li>
+              <a href="#home" class="navbar-link">Home</a>
+            </li>
+            <li>
+              <a href="#about" class="navbar-link">About</a>
+            </li>
+            <li>
+              <a href="#projects" class="navbar-link">Projects</a>
+            </li>
+            <li>
+              <a href="#contact" class="navbar-link">Contact</a>
+            </li>
+          </ul>
+          <ul>
+            <div class="theme-wrappre">
+              <button id="theme-btn" class="btn theme">Change Theme</button>
+            </div>
+          </ul>
+        </nav>
+        <button class="nav-open-btn" data-nav-toggler>
+          <i class="fa-solid fa-bars"></i>
+        </button>
+        <div class="overlay" data-nav-toggler data-overlay></div>
+      </div>
+    </header>
+
+    <main>
+      <article>
+        <!-- Added id="home" for smooth scrolling -->
+        <section id="home" class="section hero">
+          <div class="container">
+            <div class="hero-content">
+              <h1 class="h1 title">Hi, I'm Khushal, a FullStack Web Devloper.</h1>
+              <p class="section-text">
+                Hello! I'm Khushal, a freelance front end web developer &
+                developer based in Bangalore. I’m very passionate about the work
+                that I do.
+              </p>
+              <div class="social-icons-wrapper">
+                <a href="#"><i style="color: #f3b500" class="fa-brands fa-linkedin"></i></a>
+                <a href="#"><i style="color: #ea07b9" class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i style="color: #02e9cf" class="fa-brands fa-github"></i></a>
+                <a href="#"><i style="color: #ef7816" class="fa-brands fa-facebook"></i></a>
+              </div>
+              <div class="btn-wrapper">
+                <a href="#projects" class="btn">See My Works</a>
+                <a href="#contact" class="btn">Contact Me</a>
+              </div>
+            </div>
+            <figure class="hero-banner">
+              <img
+                src="./assets/images/IMG_20231017_202747_775.jpg"
+                width="560"
+                height="560"
+                alt="Khushal"
+                class="w-100"
+              />
+            </figure>
+          </div>
+        </section>
+        
+        <div class="divider" data-theme="black"></div>
+
+        <!-- Added id="about" for smooth scrolling -->
+        <section id="about" class="section about">
+          <div class="container">
+            <div class="wrapper">
+              <div class="left">
+                <h2 class="h2 section-title">My Skills</h2>
+                <p class="section-text">
+                  Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                  Reprehenderit quasi consequatur placeat vel ad, repudiandae
+                  neque nam nemo odit aperiam? Delectus ducimus quia ratione
+                  placeat id molestiae facilis, debitis rerum!
+                </p>
+              </div>
+              <ul class="progress-list">
+                <li class="progress-item">
+                  <div class="label-wrapper">
+                    <p>Web Devlopment</p>
+                    <span class="span">100%</span>
+                  </div>
+                  <div class="progress">
+                    <div
+                      class="progress-fill"
+                      style="width: 100%; background-color: #f3b500"
+                    ></div>
+                  </div>
+                </li>
+                <li class="progress-item">
+                  <div class="label-wrapper">
+                    <p>App Devlopment</p>
+                    <span class="span">0%</span>
+                  </div>
+                  <div class="progress">
+                    <div
+                      class="progress-fill"
+                      style="width: 80%; background-color: #ea07b9"
+                    ></div>
+                  </div>
+                </li>
+                <li class="progress-item">
+                  <div class="label-wrapper">
+                    <p>Backend Devlopment</p>
+                    <span class="span">50%</span>
+                  </div>
+                  <div class="progress">
+                    <div
+                      class="progress-fill"
+                      style="width: 85%; background-color: #02e9cf"
+                    ></div>
+                  </div>
+                </li>
+                <li class="progress-item">
+                  <div class="label-wrapper">
+                    <p>Testing</p>
+                    <span class="span">10%</span>
+                  </div>
+                  <div class="progress">
+                    <div
+                      class="progress-fill"
+                      style="width: 90%; background-color: #ef7816"
+                    ></div>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <ul class="grid-list">
+              <li>
+                <div class="about-card">
+                  <div class="card-icon">
+                    <i style="color: #f3b500" class="fa-solid fa-code"></i>
+                  </div>
+                  <h3 class="h4 card-title">Web Design</h3>
+                  <p class="card-text">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Laboriosam vero, praesentium voluptates, omnis eligendi
+                    repudiandae animi quae blanditiis ex laborum culpa.
+                    Obcaecati placeat tempore deleniti nesciunt error
+                    exercitationem. Placeat, sint.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <div class="about-card">
+                  <div class="card-icon">
+                    <i style="color: #ea07b9" class="fa-solid fa-database"></i>
+                  </div>
+                  <h3 class="h4 card-title">Web Design</h3>
+                  <p class="card-text">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Laboriosam vero, praesentium voluptates, omnis eligendi
+                    repudiandae animi quae blanditiis ex laborum culpa.
+                    Obcaecati placeat tempore deleniti nesciunt error
+                    exercitationem. Placeat, sint.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <div class="about-card">
+                  <div class="card-icon">
+                    <i style="color: #02e9cf" class="fa-solid fa-file-code"></i>
+                  </div>
+                  <h3 class="h4 card-title">Web Design</h3>
+                  <p class="card-text">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Laboriosam vero, praesentium voluptates, omnis eligendi
+                    repudiandae animi quae blanditiis ex laborum culpa.
+                    Obcaecati placeat tempore deleniti nesciunt error
+                    exercitationem. Placeat, sint.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <div class="about-card">
+                  <div class="card-icon">
+                    <i style="color: #ef7816" class="fa-brands fa-codepen"></i>
+                  </div>
+                  <h3 class="h4 card-title">Web Design</h3>
+                  <p class="card-text">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Laboriosam vero, praesentium voluptates, omnis eligendi
+                    repudiandae animi quae blanditiis ex laborum culpa.
+                    Obcaecati placeat tempore deleniti nesciunt error
+                    exercitationem. Placeat, sint.
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <div class="divider" data-theme="black"></div>
+
+        <!-- Added id="projects" for smooth scrolling -->
+        <section id="projects" class="section project">
+          <div class="container">
+            <div class="title-wrapper">
+              <div>
+                <h2 class="h2 section-title">Latest Projects</h2>
+                <p class="section-text">Check out some of my latest projects</p>
+              </div>
+              <button class="btn">See All Projects</button>
+            </div>
+            <ul class="grid-list">
+              <li>
+                <div class="project-card project-card-one">
+                  <div class="card-content">
+                    <p class="card-type">Web Design</p>
+                    <h3 class="h3 card-title">Youtube Theme</h3>
+                    <p class="card-text">
+                      Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                      Deserunt alias quia recusandae, necessitatibus qui dolores
+                      quidem sequi nisi inventore ab ullam facere? Quia earum
+                      accusamus eligendi at velit distinctio error!
+                    </p>
+                    <a href="#" class="btn-text" style="color: #a07cc5">
+                      <span class="span">See Project</span>
+                    </a>
+                  </div>
+                  <figure class="card-banner">
+                    <img
+                      src="./assets/images/project-1.png"
+                      width="650"
+                      height="370"
+                      alt="Web-Design"
+                      class="w-100"
+                    />
+                  </figure>
+                </div>
+              </li>
+              <li>
+                <div class="project-card project-card-two">
+                  <div class="card-content">
+                    <p class="card-type">Mobile Design</p>
+                    <h3 class="h3 card-title">Twitter App</h3>
+                    <p class="card-text">
+                      Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                      Deserunt alias quia recusandae, necessitatibus qui dolores
+                      quidem sequi nisi inventore ab ullam facere? Quia earum
+                      accusamus eligendi at velit distinctio error!
+                    </p>
+                    <a href="#" class="btn-text" style="color: #3f78e0">
+                      <span class="span">See Project</span>
+                    </a>
+                  </div>
+                  <figure class="card-banner">
+                    <img
+                      src="./assets/images/project-2.png"
+                      width="650"
+                      height="370"
+                      alt="Web-Design"
+                      class="w-100"
+                    />
+                  </figure>
+                </div>
+              </li>
+              <li>
+                <div class="project-card project-card-three">
+                  <div class="card-content">
+                    <p class="card-type">Mobile App</p>
+                    <h3 class="h3 card-title">Facebook App</h3>
+                    <p class="card-text">
+                      Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                      Deserunt alias quia recusandae, necessitatibus qui dolores
+                      quidem sequi nisi inventore ab ullam facere? Quia earum
+                      accusamus eligendi at velit distinctio error!
+                    </p>
+                    <a href="#" class="btn-text" style="color: #7cb798">
+                      <span class="span">See Project</span>
+                    </a>
+                  </div>
+                  <figure class="card-banner">
+                    <img
+                      src="./assets/images/project-3.png"
+                      width="650"
+                      height="370"
+                      alt="Web-Design"
+                      class="w-100"
+                    />
+                  </figure>
+                </div>
+              </li>
+              <li>
+                <div class="project-card project-card-four">
+                  <div class="card-content">
+                    <p class="card-type">Mobile App</p>
+                    <h3 class="h3 card-title">Github Design</h3>
+                    <p class="card-text">
+                      Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                      Deserunt alias quia recusandae, necessitatibus qui dolores
+                      quidem sequi nisi inventore ab ullam facere? Quia earum
+                      accusamus eligendi at velit distinctio error!
+                    </p>
+                    <a href="#" class="btn-text" style="color: #d16b86">
+                      <span class="span">See Project</span>
+                    </a>
+                  </div>
+                  <figure class="card-banner">
+                    <img
+                      src="./assets/images/project-4.png"
+                      width="650"
+                      height="370"
+                      alt="Web-Design"
+                      class="w-100"
+                    />
+                  </figure>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <div class="divider" data-theme="black"></div>
+
+        <!-- Added id="contact" for smooth scrolling -->
+        <section id="contact" class="section contact">
+          <div class="container">
+            <div class="contact-card">
+              <div class="contact-content">
+                <div class="card-icon">
+                  <i style="font-size: 50px" class="fa-solid fa-envelope"></i>
+                </div>
+                <h2 class="h2 section-title">Let's Connect and Explore.</h2>
+                <p class="section-text">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  Tenetur blanditiis corrupti ipsum libero, dolorum in possimus
+                  modi voluptatem, similique ab rem cumque quidem distinctio at
+                  fugit eaque exercitationem sapiente voluptas.
+                </p>
+              </div>
+
+              <form action="" method="post" class="contact-form">
+                <div class="input-wrapper">
+                  <input
+                    type="text"
+                    name="name"
+                    placeholder="Name *"
+                    required
+                    class="input-field"
+                  />
+                  <input
+                    type="email"
+                    name="email"
+                    placeholder="Email *"
+                    required
+                    class="input-field"
+                  />
+                </div>
+                <textarea
+                  name="message"
+                  placeholder="Message *"
+                  required
+                  class="input-field"
+                  id=""
+                ></textarea>
+                <button type="submit" class="btn">Send Message</button>
+              </form>
+            </div>
+          </div>
+        </section>
+        
+        <div class="divider" data-theme="black"></div>
+
+        <footer class="footer">
+          <div class="container">
+            <div class="footer-inner-container">
+              <p class="copyright">&copy; 2025 Khushal. All Rights Reserved</p>
+              <ul class="social-icons-wrapper">
+                <li>
+                  <a href="#" class="social-link">
+                    <i style="color: #f3b500" class="fa-brands fa-linkedin"></i>
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="social-link">
+                    <i style="color: #ea07b9" class="fa-brands fa-twitter"></i>
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="social-link">
+                    <i style="color: #02e9cf" class="fa-brands fa-github"></i>
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="social-link">
+                    <i style="color: #ef7816" class="fa-brands fa-facebook"></i>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </footer>
+      </article>
+    </main>
+    
+    <script>
+      // =======================================================
+      // === Global Constants and DOM Element Selection ===
+      // =======================================================
+
+      const navbar = document.querySelector('[data-navbar]');
+      const navTogglerElements = document.querySelectorAll('[data-nav-toggler]');
+      const overlay = document.querySelector('[data-overlay]');
+      const themeBtn = document.querySelector('#theme-btn');
+      const body = document.body;
+      const getAllDividers = document.querySelectorAll('.divider');
+      const navLinks = document.querySelectorAll('.navbar-link');
+
+      // =======================================================
+      // === Reusable Utility Functions ===
+      // =======================================================
+
+      /**
+       * A utility function to add an event listener to a collection of elements.
+       * @param {NodeList} elements - A NodeList of elements to which the listener will be added.
+       * @param {string} eventType - The type of event to listen for (e.g., 'click').
+       * @param {Function} callbackFunc - The function to execute when the event is triggered.
+       */
+      function addEventListenerToElements(elements, eventType, callbackFunc) {
+        if (!elements) return;
+        for (let i = 0; i < elements.length; i++) {
+          elements[i].addEventListener(eventType, callbackFunc);
+        }
+      }
+
+      // =======================================================
+      // === Navigation and Theme Toggle Logic ===
+      // =======================================================
+
+      /**
+       * Toggles the 'active' class on the navbar and overlay to show/hide them.
+       */
+      function handleToggleNavbar() {
+        if (!navbar || !overlay) return;
+        navbar.classList.toggle('active');
+        overlay.classList.toggle('active');
+      }
+
+      /**
+       * Toggles the theme of the website. Cycles through 'black', 'blue', and 'violet'.
+       * It also saves the current theme to localStorage for persistence.
+       */
+      function handleThemeToggle() {
+        const themes = ['black', 'blue', 'violet'];
+        let currentTheme = body.className;
+        let currentIndex = themes.indexOf(currentTheme);
+        const nextIndex = (currentIndex + 1) % themes.length;
+        const nextTheme = themes[nextIndex];
+
+        if (currentTheme) {
+          body.classList.remove(currentTheme);
+        }
+        body.classList.add(nextTheme);
+
+        if (getAllDividers) {
+          getAllDividers.forEach(item => {
+            item.setAttribute('data-theme', nextTheme);
+          });
+        }
+
+        localStorage.setItem('website-theme', nextTheme);
+      }
+
+      /**
+       * Sets the initial theme on page load by checking localStorage.
+       * If no theme is saved, it defaults to the first theme in the sequence.
+       */
+      function initializeTheme() {
+        const savedTheme = localStorage.getItem('website-theme');
+        const defaultTheme = 'black'; 
+        const themes = ['black', 'blue', 'violet'];
+
+        if (savedTheme && themes.includes(savedTheme)) {
+          body.classList.remove(...themes);
+          body.classList.add(savedTheme);
+          if (getAllDividers) {
+            getAllDividers.forEach(item => {
+              item.setAttribute('data-theme', savedTheme);
+            });
+          }
+        } else {
+          body.classList.add(defaultTheme);
+          if (getAllDividers) {
+            getAllDividers.forEach(item => {
+              item.setAttribute('data-theme', defaultTheme);
+            });
+          }
+        }
+      }
+
+      /**
+       * Handles smooth scrolling for navigation links.
+       * @param {Event} event - The click event object.
+       */
+      function handleSmoothScroll(event) {
+          event.preventDefault();
+          
+          // Close the mobile navbar after clicking a link
+          if (navbar.classList.contains('active')) {
+              handleToggleNavbar();
+          }
+
+          const targetId = this.getAttribute('href');
+          const targetSection = document.querySelector(targetId);
+
+          if (targetSection) {
+              targetSection.scrollIntoView({
+                  behavior: 'smooth'
+              });
+          }
+      }
+
+      // =======================================================
+      // === Initialization on Page Load ===
+      // =======================================================
+
+      // Call the initialization function to set the correct theme
+      initializeTheme();
+
+      // Attach the toggle function to all nav toggler elements
+      addEventListenerToElements(navTogglerElements, 'click', handleToggleNavbar);
+
+      // Attach the smooth scroll function to all navigation links
+      addEventListenerToElements(navLinks, 'click', handleSmoothScroll);
+      
+      // Attach the theme toggle function to the theme button
+      themeBtn.addEventListener('click', handleThemeToggle);
+      
+    </script>
+  </body>
+</html>
